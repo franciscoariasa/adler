@@ -1,0 +1,1 @@
+app que calcula los ohm de las resistencias.

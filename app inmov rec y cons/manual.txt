@@ -1,0 +1,1 @@
+App que sirve para manejar reclamos de consultas a inmobiliarias. Recibe el reclamo de un formulario y lo envia a una base de datos y por mail. 

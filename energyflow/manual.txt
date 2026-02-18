@@ -1,0 +1,1 @@
+La app utiliza sensores, que luego son enviados por la red a la app. Sirve para el manejo de energía inteligente.
